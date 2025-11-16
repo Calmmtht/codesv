@@ -214,13 +214,13 @@ function ExtensionPage() {
           </p>
           {/* KHỐI DOWNLOAD MỚI */}
           <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6 mt-8">
-            <a href={`${API_URL}/ext.rar`} download="Autobot_Extension_VPS.rar">
+            <a href={`${API_URL}/wwwroot/ext.rar`} download="Autobot_Extension_VPS.rar">
               <button className="px-8 py-3 text-lg bg-cyan-600 hover:bg-cyan-700 transition duration-300 rounded-full text-white font-bold shadow-xl transform hover:scale-105 w-full" >
                 <FontAwesomeIcon icon={faDownload} className="mr-3" />
                 Tải Ext (VPS/Smart Pro)
               </button>
             </a>
-            <a href={`${API_URL}/ext_entrade.rar`} download="Entrade_Extension.rar">
+            <a href={`${API_URL}/wwwroot/ext_entrade.rar`} download="Entrade_Extension.rar">
               <button className="px-8 py-3 text-lg bg-blue-600 hover:bg-blue-700 transition duration-300 rounded-full text-white font-bold shadow-xl transform hover:scale-105 w-full" >
                 <FontAwesomeIcon icon={faDownload} className="mr-3" />
                 Tải Ext (Entrade X)

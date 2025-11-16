@@ -370,7 +370,20 @@ app.UseForwardedHeaders(new ForwardedHeadersOptions
 });
 
 app.UseDefaultFiles();
-app.UseStaticFiles();
+//app.UseStaticFiles();
+app.UseStaticFiles(new StaticFileOptions
+{
+    // Đảm bảo phục vụ file tĩnh qua cổng /api
+    RequestPath = "/api",
+    
+    // Yêu cầu C# phục vụ file .js dưới dạng application/javascript
+    ContentTypeProvider = new FileExtensionContentTypeProvider(
+        new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            [".js"] = "application/javascript" 
+        }
+    )
+});
 
 app.UseHttpsRedirection();
 
